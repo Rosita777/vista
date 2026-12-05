@@ -1,0 +1,4 @@
+# Local GPU inference and entailment judge.
+vllm==0.15.1
+transformers==4.57.6
+Pillow>=10
